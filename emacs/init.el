@@ -119,3 +119,5 @@
 (load-file "~/.emacs.d/config/general.el")
 (load-file "~/.emacs.d/config/evil.el")
 (load-file "~/.emacs.d/config/speedbar.el")
+(load-file "~/.emacs.d/config/dired.el")
+(load-file "~/.emacs.d/config/keymappings/dired.el")
