@@ -6,7 +6,7 @@
  ;; If there is more than one, they won't work right.
  '(package-selected-packages
    '(corfu counsel-projectile doom-themes evil exec-path-from-shell
-	   flycheck lv modus-themes posframe vertico)))
+	   flycheck lv marginalia modus-themes posframe vertico)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
