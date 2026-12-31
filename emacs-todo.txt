@@ -3,3 +3,8 @@ P0
 Completions
 File navigations
 
+P1 
+
+List buffers
+Improve shell
+
