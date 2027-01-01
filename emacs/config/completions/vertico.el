@@ -8,3 +8,9 @@
   :ensure t
   :init
   (marginalia-mode))
+
+(use-package vertico-posframe
+  :ensure t
+  :after (vertico)
+  :init
+  (vertico-posframe-mode))

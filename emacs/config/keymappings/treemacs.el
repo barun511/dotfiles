@@ -9,6 +9,7 @@
 
 
 (evil-global-set-key 'normal (kbd "SPC e") #'treemacs-select-window)
+(evil-global-set-key 'normal (kbd "SPC f f") #'project-find-file)
 
 (evil-define-key
   'treemacs
@@ -34,4 +35,10 @@
   'treemacs
   treemacs-mode-map
   "a"
+  #'treemacs-create-file)
+
+(evil-define-key
+  'treemacs
+  treemacs-mode-map
+  (kbd "C-a")
   #'treemacs-create-dir)

@@ -7,7 +7,7 @@
  '(package-selected-packages
    '(corfu counsel-projectile doom-themes evil exec-path-from-shell
 	   flycheck lv marginalia modus-themes posframe treemacs
-	   treemacs-evil vertico)))
+	   treemacs-evil vertico vertico-posframe)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
