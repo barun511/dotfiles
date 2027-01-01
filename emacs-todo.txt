@@ -1,7 +1,7 @@
 P0
 
-Completions
-File navigations
+Completions [Done]
+File navigations [Done]
 
 P1 
 

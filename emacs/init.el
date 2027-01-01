@@ -17,9 +17,16 @@
 ;; (package-refresh-contents)
 
 ;; File specific loading things.
+(load "~/.emacs.d/config/keymappings/general.el")
+
 (load "~/.emacs.d/config/evil.el")
+
 (load "~/.emacs.d/config/completions/vertico.el")
 (load "~/.emacs.d/config/completions/corfu.el")
+
+(load "~/.emacs.d/config/file-navigation/treemacs.el")
+(load "~/.emacs.d/config/keymappings/treemacs.el")
+
 
 ;; Things below here are candidates to be moved into their own file.
 (use-package modus-themes

@@ -1,3 +1,6 @@
+;; -*- lexical-binding: t; -*-
+
+;; pointless now, keeping around as vibes.
 (defun toggle-or-open-treemacs ()
   (interactive)
   (if (eq (treemacs-current-visibility) 'visible)
@@ -5,7 +8,7 @@
     (treemacs)))
 
 
-(evil-global-set-key 'normal (kbd "SPC e") #'toggle-or-open-treemacs)
+(evil-global-set-key 'normal (kbd "SPC e") #'treemacs-select-window)
 
 (evil-define-key
   'treemacs
@@ -14,3 +17,21 @@
   #'(lambda ()
       (interactive)
       (evil-window-prev 0)))
+
+(evil-define-key
+  'treemacs
+  treemacs-mode-map
+  "a"
+  #'mytreemacs-create)
+
+(defun mytreemacs-create (name)
+  (interactive "sName: ")
+  (if (string-suffix-p "/" name)
+      (make-directory name t)
+    (write-region "" nil name)))
+
+(evil-define-key
+  'treemacs
+  treemacs-mode-map
+  "a"
+  #'treemacs-create-dir)

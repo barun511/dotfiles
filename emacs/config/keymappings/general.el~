@@ -1,0 +1,1 @@
+(keymap-global-set "ESC <escape>" #'keyboard-escape-quit)
